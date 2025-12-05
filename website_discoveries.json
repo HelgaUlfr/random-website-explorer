@@ -1,0 +1,3136 @@
+[
+  {
+    "domain": "semall.com",
+    "pattern": "word_mashup",
+    "type": "blocked/forbidden",
+    "timestamp": "2025-12-03T22:20:43.128381",
+    "attempt": 9
+  },
+  {
+    "domain": "beartech.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-03T22:20:46.850832",
+    "attempt": 12
+  },
+  {
+    "domain": "matar.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-03T22:20:48.402095",
+    "attempt": 17
+  },
+  {
+    "domain": "torite.com",
+    "pattern": "word_mashup",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-03T22:20:51.789063",
+    "attempt": 27
+  },
+  {
+    "domain": "the907.org",
+    "pattern": "word_number",
+    "type": "active",
+    "timestamp": "2025-12-03T22:20:53.270466",
+    "attempt": 30
+  },
+  {
+    "domain": "afe.xyz",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-03T22:20:54.209353",
+    "attempt": 32
+  },
+  {
+    "domain": "best15.com",
+    "pattern": "word_number",
+    "type": "active",
+    "timestamp": "2025-12-03T22:20:56.041864",
+    "attempt": 37
+  },
+  {
+    "domain": "miat.com",
+    "pattern": "word_mashup",
+    "type": "http-error-406",
+    "timestamp": "2025-12-03T22:20:57.615026",
+    "attempt": 40
+  },
+  {
+    "domain": "halver.app",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-03T22:20:59.936471",
+    "attempt": 43
+  },
+  {
+    "domain": "paro.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-03T22:21:02.010851",
+    "attempt": 44
+  },
+  {
+    "domain": "fire-blog.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-03T22:21:06.183535",
+    "attempt": 49
+  },
+  {
+    "domain": "pizzasuper.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-03T22:21:07.825675",
+    "attempt": 51
+  },
+  {
+    "domain": "mushoto.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-03T22:21:08.649572",
+    "attempt": 52
+  },
+  {
+    "domain": "pitop.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-03T22:21:09.381109",
+    "attempt": 53
+  },
+  {
+    "domain": "hotpro.xyz",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-03T22:21:10.523147",
+    "attempt": 54
+  },
+  {
+    "domain": "ivo3.com",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-03T22:21:37.201370",
+    "attempt": 2
+  },
+  {
+    "domain": "raast.org",
+    "pattern": "word_mashup",
+    "type": "blocked/forbidden",
+    "timestamp": "2025-12-03T22:21:40.582951",
+    "attempt": 3
+  },
+  {
+    "domain": "lire.co",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-03T22:21:42.810295",
+    "attempt": 8
+  },
+  {
+    "domain": "gold2018.com",
+    "pattern": "word_number",
+    "type": "active",
+    "timestamp": "2025-12-03T22:21:47.439137",
+    "attempt": 18
+  },
+  {
+    "domain": "staand.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-03T22:21:48.534663",
+    "attempt": 20
+  },
+  {
+    "domain": "serverzone.io",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-03T22:21:50.910522",
+    "attempt": 26
+  },
+  {
+    "domain": "ixe.net",
+    "pattern": "syllable_pattern",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-03T22:21:51.608861",
+    "attempt": 27
+  },
+  {
+    "domain": "ty1.com",
+    "pattern": "syllable_pattern",
+    "type": "http-error-503",
+    "timestamp": "2025-12-03T22:21:52.865142",
+    "attempt": 28
+  },
+  {
+    "domain": "dli.online",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-03T22:26:26.987711",
+    "attempt": 6
+  },
+  {
+    "domain": "prze.com",
+    "pattern": "word_mashup",
+    "type": "blocked/forbidden",
+    "timestamp": "2025-12-03T22:26:55.144824",
+    "attempt": 26
+  },
+  {
+    "domain": "hoter.net",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-03T22:36:40.270283",
+    "attempt": 2
+  },
+  {
+    "domain": "orf.net",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-03T22:37:01.430611",
+    "attempt": 6
+  },
+  {
+    "domain": "megaburger.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-03T22:37:28.157568",
+    "attempt": 7
+  },
+  {
+    "domain": "cloud53.com",
+    "pattern": "word_number",
+    "type": "active",
+    "timestamp": "2025-12-03T22:38:02.220650",
+    "attempt": 17
+  },
+  {
+    "domain": "mylast.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-03T22:44:25.253348",
+    "attempt": 15
+  },
+  {
+    "domain": "nowtar.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-03T22:48:13.416686",
+    "attempt": 2
+  },
+  {
+    "domain": "dev15.com",
+    "pattern": "word_number",
+    "type": "active",
+    "timestamp": "2025-12-03T22:57:11.937717",
+    "attempt": 2
+  },
+  {
+    "domain": "hourgym.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-03T22:57:22.839067",
+    "attempt": 8
+  },
+  {
+    "domain": "photowalk.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-03T22:57:37.053558",
+    "attempt": 11
+  },
+  {
+    "domain": "techtop.co",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-03T23:11:26.347194",
+    "attempt": 6
+  },
+  {
+    "domain": "fun26.com",
+    "pattern": "numeric_insertion",
+    "type": "active",
+    "timestamp": "2025-12-03T23:11:29.199177",
+    "attempt": 8
+  },
+  {
+    "domain": "foxime.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-03T23:11:31.754476",
+    "attempt": 11
+  },
+  {
+    "domain": "li6.com",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-03T23:11:34.427056",
+    "attempt": 17
+  },
+  {
+    "domain": "nege.net",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-03T23:11:35.992023",
+    "attempt": 19
+  },
+  {
+    "domain": "viewfilm.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-03T23:11:37.158768",
+    "attempt": 20
+  },
+  {
+    "domain": "ikca.com",
+    "pattern": "acronym_style",
+    "type": "active",
+    "timestamp": "2025-12-03T23:11:40.197779",
+    "attempt": 21
+  },
+  {
+    "domain": "yap.org",
+    "pattern": "reverse_domain",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-03T23:11:40.567259",
+    "attempt": 22
+  },
+  {
+    "domain": "gymonline.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-03T23:11:41.292001",
+    "attempt": 24
+  },
+  {
+    "domain": "sea.com",
+    "pattern": "prefix_suffix",
+    "type": "active",
+    "timestamp": "2025-12-03T23:11:45.316989",
+    "attempt": 31
+  },
+  {
+    "domain": "appcore.com",
+    "pattern": "tech_term",
+    "type": "active",
+    "timestamp": "2025-12-03T23:19:27.701168",
+    "attempt": 1
+  },
+  {
+    "domain": "wuvl.com",
+    "pattern": "consonant_cluster",
+    "type": "blocked/forbidden",
+    "timestamp": "2025-12-03T23:19:30.261459",
+    "attempt": 5
+  },
+  {
+    "domain": "eca.io",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-03T23:19:31.021207",
+    "attempt": 7
+  },
+  {
+    "domain": "ohu.co",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-03T23:19:32.163169",
+    "attempt": 11
+  },
+  {
+    "domain": "qher.com",
+    "pattern": "vowel_pattern",
+    "type": "blocked/forbidden",
+    "timestamp": "2025-12-03T23:19:32.912218",
+    "attempt": 14
+  },
+  {
+    "domain": "ees.io",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-03T23:19:33.741353",
+    "attempt": 16
+  },
+  {
+    "domain": "sedog.org",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-03T23:19:34.781245",
+    "attempt": 18
+  },
+  {
+    "domain": "top.xyz",
+    "pattern": "prefix_suffix",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-03T23:19:35.841151",
+    "attempt": 21
+  },
+  {
+    "domain": "vire.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-03T23:19:38.016130",
+    "attempt": 29
+  },
+  {
+    "domain": "cinice.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-03T23:19:41.946211",
+    "attempt": 38
+  },
+  {
+    "domain": "bluta.com",
+    "pattern": "word_mashup",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-03T23:28:24.387517",
+    "attempt": 1
+  },
+  {
+    "domain": "oldly.com",
+    "pattern": "brand_style",
+    "type": "active",
+    "timestamp": "2025-12-03T23:28:25.187095",
+    "attempt": 3
+  },
+  {
+    "domain": "salbuy.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-03T23:28:26.352620",
+    "attempt": 5
+  },
+  {
+    "domain": "kp.com",
+    "pattern": "acronym_style",
+    "type": "active",
+    "timestamp": "2025-12-03T23:28:29.754468",
+    "attempt": 8
+  },
+  {
+    "domain": "super128.net",
+    "pattern": "word_number",
+    "type": "active",
+    "timestamp": "2025-12-03T23:28:32.375109",
+    "attempt": 16
+  },
+  {
+    "domain": "nowfire.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-03T23:28:33.092634",
+    "attempt": 18
+  },
+  {
+    "domain": "yywi.com",
+    "pattern": "vowel_pattern",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-03T23:28:34.502421",
+    "attempt": 23
+  },
+  {
+    "domain": "big80.com",
+    "pattern": "word_number",
+    "type": "active",
+    "timestamp": "2025-12-03T23:28:37.817423",
+    "attempt": 29
+  },
+  {
+    "domain": "oldfy.com",
+    "pattern": "brand_style",
+    "type": "active",
+    "timestamp": "2025-12-03T23:28:38.312629",
+    "attempt": 30
+  },
+  {
+    "domain": "chifr.com",
+    "pattern": "phonetic_hash",
+    "type": "active",
+    "timestamp": "2025-12-03T23:28:39.382987",
+    "attempt": 33
+  },
+  {
+    "domain": "eno1.com",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-03T23:32:24.080594",
+    "attempt": 1
+  },
+  {
+    "domain": "deog.net",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-03T23:32:26.296818",
+    "attempt": 2
+  },
+  {
+    "domain": "tsal.xyz",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-03T23:32:27.003403",
+    "attempt": 4
+  },
+  {
+    "domain": "zevir.com",
+    "pattern": "reverse_domain",
+    "type": "blocked/forbidden",
+    "timestamp": "2025-12-03T23:32:27.886607",
+    "attempt": 5
+  },
+  {
+    "domain": "juicear.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-03T23:32:29.143864",
+    "attempt": 10
+  },
+  {
+    "domain": "htrae.org",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-03T23:32:30.868974",
+    "attempt": 18
+  },
+  {
+    "domain": "web58.com",
+    "pattern": "word_number",
+    "type": "active",
+    "timestamp": "2025-12-03T23:32:39.495269",
+    "attempt": 32
+  },
+  {
+    "domain": "wodp.com",
+    "pattern": "consonant_cluster",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-03T23:32:42.987016",
+    "attempt": 35
+  },
+  {
+    "domain": "walkdigital.com",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-03T23:32:43.716385",
+    "attempt": 37
+  },
+  {
+    "domain": "isig.net",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-03T23:32:45.663445",
+    "attempt": 44
+  },
+  {
+    "domain": "webflow.org",
+    "pattern": "tech_term",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-03T23:37:07.976695",
+    "attempt": 1
+  },
+  {
+    "domain": "lastus.com",
+    "pattern": "word_mashup",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-03T23:37:08.468836",
+    "attempt": 2
+  },
+  {
+    "domain": "insee.xyz",
+    "pattern": "prefix_suffix",
+    "type": "active",
+    "timestamp": "2025-12-03T23:37:09.654606",
+    "attempt": 7
+  },
+  {
+    "domain": "picey.com",
+    "pattern": "word_mashup",
+    "type": "blocked/forbidden",
+    "timestamp": "2025-12-03T23:37:10.742246",
+    "attempt": 9
+  },
+  {
+    "domain": "read.com",
+    "pattern": "prefix_suffix",
+    "type": "active",
+    "timestamp": "2025-12-03T23:37:12.396737",
+    "attempt": 12
+  },
+  {
+    "domain": "juicesimple.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-03T23:37:13.705639",
+    "attempt": 17
+  },
+  {
+    "domain": "zit.net",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-03T23:37:17.320534",
+    "attempt": 18
+  },
+  {
+    "domain": "prog.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-03T23:38:00.752238",
+    "attempt": 23
+  },
+  {
+    "domain": "techstack.com",
+    "pattern": "tech_term",
+    "type": "active",
+    "timestamp": "2025-12-03T23:38:01.888123",
+    "attempt": 24
+  },
+  {
+    "domain": "pricenet.co",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-03T23:38:02.627008",
+    "attempt": 26
+  },
+  {
+    "domain": "ehq.com",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-03T23:38:04.369902",
+    "attempt": 28
+  },
+  {
+    "domain": "global1995.com",
+    "pattern": "word_number",
+    "type": "active",
+    "timestamp": "2025-12-03T23:38:06.157476",
+    "attempt": 35
+  },
+  {
+    "domain": "mobie.xyz",
+    "pattern": "prefix_suffix",
+    "type": "active",
+    "timestamp": "2025-12-03T23:38:08.309965",
+    "attempt": 43
+  },
+  {
+    "domain": "sellwater.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-03T23:38:09.017461",
+    "attempt": 45
+  },
+  {
+    "domain": "yn.com",
+    "pattern": "acronym_style",
+    "type": "active",
+    "timestamp": "2025-12-03T23:38:10.379530",
+    "attempt": 50
+  },
+  {
+    "domain": "catgood.com",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-03T23:38:17.036795",
+    "attempt": 61
+  },
+  {
+    "domain": "app19.com",
+    "pattern": "numeric_insertion",
+    "type": "active",
+    "timestamp": "2025-12-03T23:38:21.309616",
+    "attempt": 83
+  },
+  {
+    "domain": "marst.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-03T23:51:32.946535",
+    "attempt": 1
+  },
+  {
+    "domain": "foodbase.com",
+    "pattern": "brand_style",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-03T23:51:39.222166",
+    "attempt": 3
+  },
+  {
+    "domain": "web22.com",
+    "pattern": "word_number",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-03T23:51:40.587035",
+    "attempt": 4
+  },
+  {
+    "domain": "priceify.com",
+    "pattern": "brand_style",
+    "type": "active",
+    "timestamp": "2025-12-03T23:51:42.459034",
+    "attempt": 12
+  },
+  {
+    "domain": "film64.com",
+    "pattern": "word_number",
+    "type": "active",
+    "timestamp": "2025-12-03T23:51:44.312044",
+    "attempt": 13
+  },
+  {
+    "domain": "fo8.com",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-03T23:51:45.342064",
+    "attempt": 14
+  },
+  {
+    "domain": "uou4.com",
+    "pattern": "acronym_style",
+    "type": "active",
+    "timestamp": "2025-12-03T23:51:48.864574",
+    "attempt": 16
+  },
+  {
+    "domain": "theprice.com",
+    "pattern": "brand_style",
+    "type": "active",
+    "timestamp": "2025-12-03T23:51:50.292167",
+    "attempt": 22
+  },
+  {
+    "domain": "osa.app",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-03T23:51:50.952010",
+    "attempt": 23
+  },
+  {
+    "domain": "gopic.com",
+    "pattern": "brand_style",
+    "type": "blocked/forbidden",
+    "timestamp": "2025-12-03T23:51:51.832242",
+    "attempt": 24
+  },
+  {
+    "domain": "aa44.com",
+    "pattern": "acronym_style",
+    "type": "active",
+    "timestamp": "2025-12-03T23:53:46.696363",
+    "attempt": 2
+  },
+  {
+    "domain": "truo.com",
+    "pattern": "phonetic_hash",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-03T23:53:48.183230",
+    "attempt": 3
+  },
+  {
+    "domain": "payast.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-03T23:53:49.583330",
+    "attempt": 9
+  },
+  {
+    "domain": "kywolf.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-03T23:53:50.141332",
+    "attempt": 10
+  },
+  {
+    "domain": "goodfy.com",
+    "pattern": "brand_style",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-03T23:53:52.083051",
+    "attempt": 16
+  },
+  {
+    "domain": "dealspot.net",
+    "pattern": "brand_style",
+    "type": "active",
+    "timestamp": "2025-12-03T23:53:52.619740",
+    "attempt": 17
+  },
+  {
+    "domain": "skylove.com",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-03T23:53:53.738102",
+    "attempt": 18
+  },
+  {
+    "domain": "mozg.com",
+    "pattern": "consonant_cluster",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-03T23:53:55.252996",
+    "attempt": 24
+  },
+  {
+    "domain": "linksell.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-03T23:53:56.855804",
+    "attempt": 28
+  },
+  {
+    "domain": "imo.com",
+    "pattern": "syllable_pattern",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-03T23:53:58.468087",
+    "attempt": 30
+  },
+  {
+    "domain": "bearnight.com",
+    "pattern": "two_words",
+    "type": "blocked/forbidden",
+    "timestamp": "2025-12-04T00:03:02.541412",
+    "attempt": 2
+  },
+  {
+    "domain": "ke49.com",
+    "pattern": "acronym_style",
+    "type": "active",
+    "timestamp": "2025-12-04T00:03:04.966456",
+    "attempt": 5
+  },
+  {
+    "domain": "digistack.com",
+    "pattern": "tech_term",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T00:03:13.357632",
+    "attempt": 11
+  },
+  {
+    "domain": "getcool.net",
+    "pattern": "brand_style",
+    "type": "active",
+    "timestamp": "2025-12-04T00:03:14.600148",
+    "attempt": 16
+  },
+  {
+    "domain": "zd22.com",
+    "pattern": "acronym_style",
+    "type": "404-page",
+    "timestamp": "2025-12-04T00:03:16.904119",
+    "attempt": 23
+  },
+  {
+    "domain": "gymtion.com",
+    "pattern": "prefix_suffix",
+    "type": "active",
+    "timestamp": "2025-12-04T00:03:24.584557",
+    "attempt": 26
+  },
+  {
+    "domain": "ichb.com",
+    "pattern": "acronym_style",
+    "type": "active",
+    "timestamp": "2025-12-04T00:03:25.499797",
+    "attempt": 29
+  },
+  {
+    "domain": "car2010.com",
+    "pattern": "word_number",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T00:03:32.395997",
+    "attempt": 34
+  },
+  {
+    "domain": "ekaj.net",
+    "pattern": "acronym_style",
+    "type": "active",
+    "timestamp": "2025-12-04T00:03:35.089165",
+    "attempt": 42
+  },
+  {
+    "domain": "warmly.com",
+    "pattern": "prefix_suffix",
+    "type": "active",
+    "timestamp": "2025-12-04T00:03:36.454693",
+    "attempt": 45
+  },
+  {
+    "domain": "tech-global.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-04T00:07:06.451847",
+    "attempt": 47
+  },
+  {
+    "domain": "volha.com",
+    "pattern": "consonant_cluster",
+    "type": "active",
+    "timestamp": "2025-12-04T00:07:10.611649",
+    "attempt": 51
+  },
+  {
+    "domain": "daud.io",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-04T00:07:22.309173",
+    "attempt": 61
+  },
+  {
+    "domain": "sha.net",
+    "pattern": "acronym_style",
+    "type": "http-error-502",
+    "timestamp": "2025-12-04T15:52:07.104019",
+    "attempt": 2
+  },
+  {
+    "domain": "hubwatch.com",
+    "pattern": "reverse_domain",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T15:52:10.970298",
+    "attempt": 14
+  },
+  {
+    "domain": "hour22.com",
+    "pattern": "word_number",
+    "type": "active",
+    "timestamp": "2025-12-04T15:52:13.831144",
+    "attempt": 25
+  },
+  {
+    "domain": "cv35.com",
+    "pattern": "acronym_style",
+    "type": "blocked/forbidden",
+    "timestamp": "2025-12-04T15:52:16.762220",
+    "attempt": 34
+  },
+  {
+    "domain": "jjv.com",
+    "pattern": "acronym_style",
+    "type": "http-error-502",
+    "timestamp": "2025-12-04T15:52:20.621526",
+    "attempt": 47
+  },
+  {
+    "domain": "gnos.com",
+    "pattern": "reverse_domain",
+    "type": "blocked/forbidden",
+    "timestamp": "2025-12-04T15:52:21.742590",
+    "attempt": 49
+  },
+  {
+    "domain": "newbase.co",
+    "pattern": "brand_style",
+    "type": "active",
+    "timestamp": "2025-12-04T15:52:23.601028",
+    "attempt": 54
+  },
+  {
+    "domain": "codewave.io",
+    "pattern": "tech_term",
+    "type": "active",
+    "timestamp": "2025-12-04T15:52:24.150826",
+    "attempt": 55
+  },
+  {
+    "domain": "htlaeh.com",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-04T15:52:33.070927",
+    "attempt": 70
+  },
+  {
+    "domain": "viewtv.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-04T15:52:34.024089",
+    "attempt": 71
+  },
+  {
+    "domain": "yearly.online",
+    "pattern": "brand_style",
+    "type": "active",
+    "timestamp": "2025-12-04T16:19:42.799047",
+    "attempt": 1
+  },
+  {
+    "domain": "sb.xyz",
+    "pattern": "acronym_style",
+    "type": "blocked/forbidden",
+    "timestamp": "2025-12-04T16:19:43.640899",
+    "attempt": 4
+  },
+  {
+    "domain": "gymite.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-04T16:19:46.077232",
+    "attempt": 13
+  },
+  {
+    "domain": "readzo.com",
+    "pattern": "brand_style",
+    "type": "active",
+    "timestamp": "2025-12-04T16:19:47.177345",
+    "attempt": 14
+  },
+  {
+    "domain": "silverwhite.com",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-04T16:19:47.596740",
+    "attempt": 15
+  },
+  {
+    "domain": "buy.com",
+    "pattern": "prefix_suffix",
+    "type": "active",
+    "timestamp": "2025-12-04T16:19:50.207097",
+    "attempt": 21
+  },
+  {
+    "domain": "myvideo.net",
+    "pattern": "prefix_suffix",
+    "type": "blocked/forbidden",
+    "timestamp": "2025-12-04T16:19:51.152010",
+    "attempt": 25
+  },
+  {
+    "domain": "der.co",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-04T16:19:52.617294",
+    "attempt": 31
+  },
+  {
+    "domain": "greathq.com",
+    "pattern": "brand_style",
+    "type": "active",
+    "timestamp": "2025-12-04T16:19:54.320230",
+    "attempt": 37
+  },
+  {
+    "domain": "dht.com",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-04T16:19:57.760717",
+    "attempt": 40
+  },
+  {
+    "domain": "heer.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-04T16:30:19.385539",
+    "attempt": 6
+  },
+  {
+    "domain": "plus.com",
+    "pattern": "prefix_suffix",
+    "type": "active",
+    "timestamp": "2025-12-04T16:30:20.977679",
+    "attempt": 9
+  },
+  {
+    "domain": "coderiver.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-04T16:30:22.420153",
+    "attempt": 12
+  },
+  {
+    "domain": "set6.com",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-04T16:30:23.228340",
+    "attempt": 14
+  },
+  {
+    "domain": "esuoh.com",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-04T16:30:23.855303",
+    "attempt": 15
+  },
+  {
+    "domain": "ral.net",
+    "pattern": "syllable_pattern",
+    "type": "blocked/forbidden",
+    "timestamp": "2025-12-04T16:30:25.759699",
+    "attempt": 21
+  },
+  {
+    "domain": "do8.com",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-04T16:30:27.290793",
+    "attempt": 24
+  },
+  {
+    "domain": "imdir.net",
+    "pattern": "acronym_style",
+    "type": "active",
+    "timestamp": "2025-12-04T16:30:30.850241",
+    "attempt": 25
+  },
+  {
+    "domain": "lomm.net",
+    "pattern": "consonant_cluster",
+    "type": "active",
+    "timestamp": "2025-12-04T16:30:32.634117",
+    "attempt": 32
+  },
+  {
+    "domain": "cha.app",
+    "pattern": "phonetic_hash",
+    "type": "active",
+    "timestamp": "2025-12-04T16:30:33.498313",
+    "attempt": 34
+  },
+  {
+    "domain": "lakeonline.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-04T16:33:33.525038",
+    "attempt": 5
+  },
+  {
+    "domain": "homesmall.com",
+    "pattern": "reverse_domain",
+    "type": "blocked/forbidden",
+    "timestamp": "2025-12-04T16:33:36.262892",
+    "attempt": 10
+  },
+  {
+    "domain": "teaband.com",
+    "pattern": "reverse_domain",
+    "type": "http-error-503",
+    "timestamp": "2025-12-04T16:33:37.907422",
+    "attempt": 14
+  },
+  {
+    "domain": "fishglobal.net",
+    "pattern": "two_words",
+    "type": "http-error-402",
+    "timestamp": "2025-12-04T16:33:39.842076",
+    "attempt": 18
+  },
+  {
+    "domain": "catsy.org",
+    "pattern": "brand_style",
+    "type": "active",
+    "timestamp": "2025-12-04T16:33:40.726953",
+    "attempt": 20
+  },
+  {
+    "domain": "leva.com",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-04T16:33:42.285000",
+    "attempt": 23
+  },
+  {
+    "domain": "funize.com",
+    "pattern": "brand_style",
+    "type": "active",
+    "timestamp": "2025-12-04T16:33:43.327280",
+    "attempt": 24
+  },
+  {
+    "domain": "mapic.app",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-04T16:33:44.215017",
+    "attempt": 26
+  },
+  {
+    "domain": "lionet.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-04T16:33:45.391332",
+    "attempt": 27
+  },
+  {
+    "domain": "elpmis.com",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-04T16:33:46.564022",
+    "attempt": 30
+  },
+  {
+    "domain": "online2004.net",
+    "pattern": "word_number",
+    "type": "active",
+    "timestamp": "2025-12-04T16:45:31.295260",
+    "attempt": 3
+  },
+  {
+    "domain": "bird.com",
+    "pattern": "prefix_suffix",
+    "type": "active",
+    "timestamp": "2025-12-04T16:45:33.140328",
+    "attempt": 5
+  },
+  {
+    "domain": "badnight.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-04T16:45:33.920293",
+    "attempt": 7
+  },
+  {
+    "domain": "dogcat.xyz",
+    "pattern": "two_words",
+    "type": "unknown",
+    "timestamp": "2025-12-04T16:45:39.210410",
+    "attempt": 8
+  },
+  {
+    "domain": "play-top.com",
+    "pattern": "two_words",
+    "type": "http-error-500",
+    "timestamp": "2025-12-04T16:45:43.402650",
+    "attempt": 9
+  },
+  {
+    "domain": "todayblue.com",
+    "pattern": "reverse_domain",
+    "type": "unknown",
+    "timestamp": "2025-12-04T16:45:45.353373",
+    "attempt": 10
+  },
+  {
+    "domain": "homehot.com",
+    "pattern": "reverse_domain",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T16:45:48.175408",
+    "attempt": 16
+  },
+  {
+    "domain": "playlab.net",
+    "pattern": "brand_style",
+    "type": "active",
+    "timestamp": "2025-12-04T16:45:50.853698",
+    "attempt": 20
+  },
+  {
+    "domain": "infoflow.io",
+    "pattern": "tech_term",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T16:45:53.105954",
+    "attempt": 22
+  },
+  {
+    "domain": "eivom.com",
+    "pattern": "reverse_domain",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T16:45:54.447613",
+    "attempt": 24
+  },
+  {
+    "domain": "web33.com",
+    "pattern": "numeric_insertion",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T16:45:55.440701",
+    "attempt": 25
+  },
+  {
+    "domain": "tigernews.xyz",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-04T16:45:56.153135",
+    "attempt": 26
+  },
+  {
+    "domain": "cloud2016.com",
+    "pattern": "word_number",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T16:45:57.050202",
+    "attempt": 27
+  },
+  {
+    "domain": "cev.com",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-04T16:50:20.962481",
+    "attempt": 3
+  },
+  {
+    "domain": "ptoday.com",
+    "pattern": "prefix_suffix",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T16:50:23.719194",
+    "attempt": 6
+  },
+  {
+    "domain": "prostar.org",
+    "pattern": "brand_style",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T16:50:25.920089",
+    "attempt": 7
+  },
+  {
+    "domain": "homeriver.net",
+    "pattern": "two_words",
+    "type": "unknown",
+    "timestamp": "2025-12-04T16:50:27.729029",
+    "attempt": 13
+  },
+  {
+    "domain": "mwe.xyz",
+    "pattern": "acronym_style",
+    "type": "active",
+    "timestamp": "2025-12-04T16:50:29.376838",
+    "attempt": 16
+  },
+  {
+    "domain": "sport2002.com",
+    "pattern": "word_number",
+    "type": "active",
+    "timestamp": "2025-12-04T16:50:30.941376",
+    "attempt": 18
+  },
+  {
+    "domain": "cpf.net",
+    "pattern": "acronym_style",
+    "type": "active",
+    "timestamp": "2025-12-04T16:50:36.335764",
+    "attempt": 30
+  },
+  {
+    "domain": "exjuice.com",
+    "pattern": "prefix_suffix",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T16:50:41.525725",
+    "attempt": 36
+  },
+  {
+    "domain": "usdf.com",
+    "pattern": "vowel_pattern",
+    "type": "active",
+    "timestamp": "2025-12-04T16:50:42.884666",
+    "attempt": 40
+  },
+  {
+    "domain": "myeagle.com",
+    "pattern": "brand_style",
+    "type": "active",
+    "timestamp": "2025-12-04T16:50:44.460834",
+    "attempt": 47
+  },
+  {
+    "domain": "xbfy.com",
+    "pattern": "acronym_style",
+    "type": "active",
+    "timestamp": "2025-12-04T16:54:40.170142",
+    "attempt": 3
+  },
+  {
+    "domain": "gold.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-04T16:54:45.884174",
+    "attempt": 5
+  },
+  {
+    "domain": "xhhyw.com",
+    "pattern": "acronym_style",
+    "type": "unknown",
+    "timestamp": "2025-12-04T16:54:49.391056",
+    "attempt": 11
+  },
+  {
+    "domain": "zone87.com",
+    "pattern": "word_number",
+    "type": "active",
+    "timestamp": "2025-12-04T16:54:51.253542",
+    "attempt": 17
+  },
+  {
+    "domain": "woad.com",
+    "pattern": "word_mashup",
+    "type": "unknown",
+    "timestamp": "2025-12-04T16:54:51.624098",
+    "attempt": 18
+  },
+  {
+    "domain": "fashare.com",
+    "pattern": "word_mashup",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T16:54:54.767261",
+    "attempt": 24
+  },
+  {
+    "domain": "goldplay.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-04T16:54:55.358848",
+    "attempt": 25
+  },
+  {
+    "domain": "seebook.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-04T16:54:56.637713",
+    "attempt": 27
+  },
+  {
+    "domain": "rerun.com",
+    "pattern": "prefix_suffix",
+    "type": "active",
+    "timestamp": "2025-12-04T16:54:57.518103",
+    "attempt": 29
+  },
+  {
+    "domain": "lles.net",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-04T16:55:03.781126",
+    "attempt": 42
+  },
+  {
+    "domain": "zoneify.com",
+    "pattern": "brand_style",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T16:55:04.691405",
+    "attempt": 43
+  },
+  {
+    "domain": "bookbike.com",
+    "pattern": "two_words",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T16:55:05.842695",
+    "attempt": 45
+  },
+  {
+    "domain": "ku5.com",
+    "pattern": "syllable_pattern",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T16:55:11.934035",
+    "attempt": 51
+  },
+  {
+    "domain": "suned.com",
+    "pattern": "prefix_suffix",
+    "type": "active",
+    "timestamp": "2025-12-04T16:56:14.720629",
+    "attempt": 54
+  },
+  {
+    "domain": "codi.net",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-04T16:56:15.510572",
+    "attempt": 56
+  },
+  {
+    "domain": "noil.io",
+    "pattern": "reverse_domain",
+    "type": "unknown",
+    "timestamp": "2025-12-04T16:56:16.330888",
+    "attempt": 59
+  },
+  {
+    "domain": "xkj.app",
+    "pattern": "acronym_style",
+    "type": "active",
+    "timestamp": "2025-12-04T16:56:28.370357",
+    "attempt": 62
+  },
+  {
+    "domain": "goodspot.io",
+    "pattern": "brand_style",
+    "type": "active",
+    "timestamp": "2025-12-04T16:56:30.080289",
+    "attempt": 64
+  },
+  {
+    "domain": "therun.online",
+    "pattern": "brand_style",
+    "type": "active",
+    "timestamp": "2025-12-04T16:56:31.582566",
+    "attempt": 65
+  },
+  {
+    "domain": "efrg.com",
+    "pattern": "acronym_style",
+    "type": "active",
+    "timestamp": "2025-12-04T16:56:32.392967",
+    "attempt": 67
+  },
+  {
+    "domain": "red.com",
+    "pattern": "prefix_suffix",
+    "type": "active",
+    "timestamp": "2025-12-04T16:56:35.133276",
+    "attempt": 69
+  },
+  {
+    "domain": "timezone.com",
+    "pattern": "brand_style",
+    "type": "active",
+    "timestamp": "2025-12-04T16:58:33.431221",
+    "attempt": 4
+  },
+  {
+    "domain": "mycash.org",
+    "pattern": "two_words",
+    "type": "unknown",
+    "timestamp": "2025-12-04T16:58:35.476799",
+    "attempt": 7
+  },
+  {
+    "domain": "oweow.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-04T16:58:36.331927",
+    "attempt": 9
+  },
+  {
+    "domain": "zogame.com",
+    "pattern": "word_mashup",
+    "type": "unknown",
+    "timestamp": "2025-12-04T16:58:37.620339",
+    "attempt": 10
+  },
+  {
+    "domain": "vu.co",
+    "pattern": "syllable_pattern",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T16:58:41.700753",
+    "attempt": 22
+  },
+  {
+    "domain": "seeful.com",
+    "pattern": "prefix_suffix",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T16:58:42.855652",
+    "attempt": 24
+  },
+  {
+    "domain": "hmfq.com",
+    "pattern": "acronym_style",
+    "type": "active",
+    "timestamp": "2025-12-04T16:58:44.320821",
+    "attempt": 26
+  },
+  {
+    "domain": "sithappy.com",
+    "pattern": "two_words",
+    "type": "unknown",
+    "timestamp": "2025-12-04T16:58:47.040926",
+    "attempt": 28
+  },
+  {
+    "domain": "hkqba.com",
+    "pattern": "random_alnum",
+    "type": "active",
+    "timestamp": "2025-12-04T16:58:50.881313",
+    "attempt": 29
+  },
+  {
+    "domain": "trueriver.com",
+    "pattern": "brand_style",
+    "type": "unknown",
+    "timestamp": "2025-12-04T16:58:52.646169",
+    "attempt": 30
+  },
+  {
+    "domain": "pax.org",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-04T16:58:55.852677",
+    "attempt": 32
+  },
+  {
+    "domain": "yap.com",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-04T16:58:57.650579",
+    "attempt": 34
+  },
+  {
+    "domain": "oldpizza.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-04T16:59:01.595696",
+    "attempt": 37
+  },
+  {
+    "domain": "primespot.net",
+    "pattern": "brand_style",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T17:06:30.591664",
+    "attempt": 1,
+    "quality_score": 100,
+    "http_status": 200,
+    "tld": "net",
+    "has_ssl": 1,
+    "content_length": 5000,
+    "content_hash": "-1607253452282705203"
+  },
+  {
+    "domain": "sportbuy.net",
+    "pattern": "two_words",
+    "type": "unknown",
+    "timestamp": "2025-12-04T17:06:32.640663",
+    "attempt": 3,
+    "quality_score": 32,
+    "http_status": 406,
+    "tld": "net",
+    "has_ssl": 0,
+    "content_length": 226,
+    "content_hash": "7388611291993535679"
+  },
+  {
+    "domain": "superlook.com",
+    "pattern": "brand_style",
+    "type": "active",
+    "timestamp": "2025-12-04T17:06:35.653198",
+    "attempt": 10,
+    "quality_score": 75,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 1668,
+    "content_hash": "869162295281405845"
+  },
+  {
+    "domain": "max74.com",
+    "pattern": "word_number",
+    "type": "active",
+    "timestamp": "2025-12-04T17:06:36.736512",
+    "attempt": 12,
+    "quality_score": 51,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 114,
+    "content_hash": "151671874554414901"
+  },
+  {
+    "domain": "prostore.com",
+    "pattern": "prefix_suffix",
+    "type": "active",
+    "timestamp": "2025-12-04T17:06:48.956753",
+    "attempt": 18,
+    "quality_score": 82,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 3267,
+    "content_hash": "2692733616323241976"
+  },
+  {
+    "domain": "ekal.com",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-04T17:06:51.350456",
+    "attempt": 22,
+    "quality_score": 86,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 1,
+    "content_length": 3124,
+    "content_hash": "-7744414752202558993"
+  },
+  {
+    "domain": "cnu.io",
+    "pattern": "acronym_style",
+    "type": "active",
+    "timestamp": "2025-12-04T17:06:52.315674",
+    "attempt": 24,
+    "quality_score": 51,
+    "http_status": 200,
+    "tld": "io",
+    "has_ssl": 0,
+    "content_length": 114,
+    "content_hash": "151671874554414901"
+  },
+  {
+    "domain": "blogfilm.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-04T17:06:53.486506",
+    "attempt": 27,
+    "quality_score": 77,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 5000,
+    "content_hash": "-5877733527657228637"
+  },
+  {
+    "domain": "yamb.com",
+    "pattern": "consonant_cluster",
+    "type": "active",
+    "timestamp": "2025-12-04T17:06:54.215767",
+    "attempt": 29,
+    "quality_score": 83,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 4185,
+    "content_hash": "9054757461265158869"
+  },
+  {
+    "domain": "ginq.com",
+    "pattern": "consonant_cluster",
+    "type": "unknown",
+    "timestamp": "2025-12-04T17:07:08.894530",
+    "attempt": 37,
+    "quality_score": 65,
+    "http_status": 403,
+    "tld": "com",
+    "has_ssl": 1,
+    "content_length": 5000,
+    "content_hash": "-236613914091472829"
+  },
+  {
+    "domain": "worlddev.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-04T17:07:19.953144",
+    "attempt": 39,
+    "quality_score": 84,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 5000,
+    "content_hash": "-7179925745775745615"
+  },
+  {
+    "domain": "vg.net",
+    "pattern": "acronym_style",
+    "type": "active",
+    "timestamp": "2025-12-04T17:07:21.010639",
+    "attempt": 41,
+    "quality_score": 51,
+    "http_status": 200,
+    "tld": "net",
+    "has_ssl": 0,
+    "content_length": 114,
+    "content_hash": "151671874554414901"
+  },
+  {
+    "domain": "redmax.com",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-04T17:07:23.754634",
+    "attempt": 45,
+    "quality_score": 80,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 1,
+    "content_length": 5000,
+    "content_hash": "-2074444986584148589"
+  },
+  {
+    "domain": "fishblack.com",
+    "pattern": "two_words",
+    "type": "http-error-000",
+    "timestamp": "2025-12-04T17:07:24.510877",
+    "attempt": 45,
+    "quality_score": 0,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": "0"
+  },
+  {
+    "domain": "daythe.com",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-04T17:16:40.475537",
+    "attempt": 7,
+    "quality_score": 51,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 114,
+    "content_hash": "-11266676493116946"
+  },
+  {
+    "domain": "jyii.com",
+    "pattern": "vowel_pattern",
+    "type": "active",
+    "timestamp": "2025-12-04T17:16:47.437491",
+    "attempt": 9,
+    "quality_score": 58,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 612,
+    "content_hash": "-5453832616665075465"
+  },
+  {
+    "domain": "caod.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-04T17:16:48.369508",
+    "attempt": 10,
+    "quality_score": 51,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 114,
+    "content_hash": "-11266676493116946"
+  },
+  {
+    "domain": "smallwatch.com",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-04T17:16:50.891493",
+    "attempt": 19,
+    "quality_score": 51,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 114,
+    "content_hash": "-11266676493116946"
+  },
+  {
+    "domain": "nextnew.com",
+    "pattern": "brand_style",
+    "type": "active",
+    "timestamp": "2025-12-04T17:16:52.718672",
+    "attempt": 24,
+    "quality_score": 51,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 114,
+    "content_hash": "-11266676493116946"
+  },
+  {
+    "domain": "ekib.com",
+    "pattern": "reverse_domain",
+    "type": "unknown",
+    "timestamp": "2025-12-04T17:16:54.620318",
+    "attempt": 30,
+    "quality_score": 30,
+    "http_status": 403,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 93,
+    "content_hash": "1883152296693847466"
+  },
+  {
+    "domain": "tech54.com",
+    "pattern": "word_number",
+    "type": "active",
+    "timestamp": "2025-12-04T17:16:55.697938",
+    "attempt": 31,
+    "quality_score": 51,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 114,
+    "content_hash": "-11266676493116946"
+  },
+  {
+    "domain": "trueprime.com",
+    "pattern": "brand_style",
+    "type": "unknown",
+    "timestamp": "2025-12-04T17:16:56.955823",
+    "attempt": 33,
+    "quality_score": 47,
+    "http_status": 404,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 1251,
+    "content_hash": "9145385898991815665"
+  },
+  {
+    "domain": "dev5.com",
+    "pattern": "tech_term",
+    "type": "active",
+    "timestamp": "2025-12-04T17:17:00.805423",
+    "attempt": 38,
+    "quality_score": 93,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 1,
+    "content_length": 5000,
+    "content_hash": "3911615233237195889"
+  },
+  {
+    "domain": "fit52.com",
+    "pattern": "word_number",
+    "type": "active",
+    "timestamp": "2025-12-04T17:17:06.510463",
+    "attempt": 46,
+    "quality_score": 95,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 1,
+    "content_length": 5000,
+    "content_hash": "5735980963412607603"
+  },
+  {
+    "domain": "uncat.com",
+    "pattern": "prefix_suffix",
+    "type": "active",
+    "timestamp": "2025-12-04T17:17:10.065589",
+    "attempt": 48,
+    "quality_score": 96,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 1,
+    "content_length": 5000,
+    "content_hash": "6856372733837470880"
+  },
+  {
+    "domain": "housebear.com",
+    "pattern": "reverse_domain",
+    "type": "unknown",
+    "timestamp": "2025-12-04T17:17:16.510648",
+    "attempt": 56,
+    "quality_score": 65,
+    "http_status": 403,
+    "tld": "com",
+    "has_ssl": 1,
+    "content_length": 5000,
+    "content_hash": "395272441121641029"
+  },
+  {
+    "domain": "trahub.com",
+    "pattern": "brand_style",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T17:17:20.820463",
+    "attempt": 64,
+    "quality_score": 100,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 1,
+    "content_length": 5000,
+    "content_hash": "4864617838218347507"
+  },
+  {
+    "domain": "sportfit.com",
+    "pattern": "two_words",
+    "type": "unknown",
+    "timestamp": "2025-12-04T17:26:05.294932",
+    "attempt": 1,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "mylion.com",
+    "pattern": "prefix_suffix",
+    "type": "http-error-000",
+    "timestamp": "2025-12-04T17:26:09.139832",
+    "attempt": 4,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "ree.com",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-04T17:26:11.735657",
+    "attempt": 7,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "fireold.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-04T17:26:15.247169",
+    "attempt": 9,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "shsoo.com",
+    "pattern": "phonetic_hash",
+    "type": "active",
+    "timestamp": "2025-12-04T17:26:16.825305",
+    "attempt": 11,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "rruo.com",
+    "pattern": "phonetic_hash",
+    "type": "active",
+    "timestamp": "2025-12-04T17:26:17.499147",
+    "attempt": 12,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "oray.net",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-04T17:26:33.542010",
+    "attempt": 20,
+    "http_status": 200,
+    "tld": "net",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "post.com",
+    "pattern": "prefix_suffix",
+    "type": "http-error-443",
+    "timestamp": "2025-12-04T17:26:42.438837",
+    "attempt": 20,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "priver.io",
+    "pattern": "word_mashup",
+    "type": "unknown",
+    "timestamp": "2025-12-04T17:30:35.526807",
+    "attempt": 5,
+    "http_status": 200,
+    "tld": "io",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "livenight.com",
+    "pattern": "two_words",
+    "type": "http-error-443",
+    "timestamp": "2025-12-04T17:30:45.119438",
+    "attempt": 11,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "getg.xyz",
+    "pattern": "consonant_cluster",
+    "type": "active",
+    "timestamp": "2025-12-04T17:30:45.992477",
+    "attempt": 13,
+    "http_status": 200,
+    "tld": "xyz",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "goldpro.com",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-04T17:30:48.236591",
+    "attempt": 17,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "ifire.com",
+    "pattern": "prefix_suffix",
+    "type": "active",
+    "timestamp": "2025-12-04T17:30:49.786612",
+    "attempt": 19,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "tdia.com",
+    "pattern": "vowel_pattern",
+    "type": "active",
+    "timestamp": "2025-12-04T17:30:52.177115",
+    "attempt": 23,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "netsmart.io",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-04T17:30:52.787991",
+    "attempt": 24,
+    "http_status": 200,
+    "tld": "io",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "dealing.com",
+    "pattern": "prefix_suffix",
+    "type": "active",
+    "timestamp": "2025-12-04T17:30:56.403185",
+    "attempt": 30,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "pru.com",
+    "pattern": "phonetic_hash",
+    "type": "active",
+    "timestamp": "2025-12-04T17:30:57.283259",
+    "attempt": 31,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "radio-max.net",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-04T17:31:01.277150",
+    "attempt": 42,
+    "http_status": 200,
+    "tld": "net",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "cooltime.net",
+    "pattern": "reverse_domain",
+    "type": "unknown",
+    "timestamp": "2025-12-04T17:47:29.515857",
+    "attempt": 2,
+    "http_status": 200,
+    "tld": "net",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "game2001.com",
+    "pattern": "word_number",
+    "type": "active",
+    "timestamp": "2025-12-04T17:47:33.280412",
+    "attempt": 10,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "ram.com",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-04T17:47:37.202299",
+    "attempt": 12,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "ygp.com",
+    "pattern": "acronym_style",
+    "type": "http-error-443",
+    "timestamp": "2025-12-04T17:47:47.845273",
+    "attempt": 18,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "mvtea.com",
+    "pattern": "brand_style",
+    "type": "active",
+    "timestamp": "2025-12-04T17:47:51.407030",
+    "attempt": 19,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "funfast.com",
+    "pattern": "reverse_domain",
+    "type": "http-error-443",
+    "timestamp": "2025-12-04T17:47:59.742710",
+    "attempt": 22,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "sire.com",
+    "pattern": "word_mashup",
+    "type": "unknown",
+    "timestamp": "2025-12-04T17:48:01.203557",
+    "attempt": 26,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "runfire.com",
+    "pattern": "reverse_domain",
+    "type": "unknown",
+    "timestamp": "2025-12-04T17:48:05.077842",
+    "attempt": 28,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "wawl.com",
+    "pattern": "consonant_cluster",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T17:48:08.000910",
+    "attempt": 29,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "run.com",
+    "pattern": "prefix_suffix",
+    "type": "unknown",
+    "timestamp": "2025-12-04T17:48:13.051094",
+    "attempt": 37,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "vht.com",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-04T17:48:16.090651",
+    "attempt": 38,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "ouovo.com",
+    "pattern": "vowel_pattern",
+    "type": "http-error-000",
+    "timestamp": "2025-12-04T17:48:39.483502",
+    "attempt": 49,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "healthjuice.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-04T17:48:39.932019",
+    "attempt": 49,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "hlhm.net",
+    "pattern": "acronym_style",
+    "type": "http-error-000",
+    "timestamp": "2025-12-04T17:48:51.406713",
+    "attempt": 49,
+    "http_status": 200,
+    "tld": "net",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "kuw.io",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-04T17:54:40.482997",
+    "attempt": 5,
+    "http_status": 200,
+    "tld": "io",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "red-shop.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-04T17:54:42.160689",
+    "attempt": 6,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "housesimple.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-04T17:54:47.775968",
+    "attempt": 9,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "yadot.net",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-04T17:54:51.636454",
+    "attempt": 14,
+    "http_status": 200,
+    "tld": "net",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "pi2.org",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-04T17:54:54.625250",
+    "attempt": 19,
+    "http_status": 200,
+    "tld": "org",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "tuc12.com",
+    "pattern": "syllable_pattern",
+    "type": "unknown",
+    "timestamp": "2025-12-04T17:57:20.225973",
+    "attempt": 4,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "tif.co",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-04T17:57:22.149546",
+    "attempt": 11,
+    "http_status": 200,
+    "tld": "co",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "ev.net",
+    "pattern": "acronym_style",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T17:57:24.400747",
+    "attempt": 15,
+    "http_status": 200,
+    "tld": "net",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "lytestack.com",
+    "pattern": "tech_term",
+    "type": "active",
+    "timestamp": "2025-12-04T17:57:25.036449",
+    "attempt": 16,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "skyio.net",
+    "pattern": "brand_style",
+    "type": "http-error-100",
+    "timestamp": "2025-12-04T17:57:33.104801",
+    "attempt": 24,
+    "http_status": 200,
+    "tld": "net",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "net137.com",
+    "pattern": "tech_term",
+    "type": "active",
+    "timestamp": "2025-12-04T18:00:40.543955",
+    "attempt": 5,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "chi.org",
+    "pattern": "phonetic_hash",
+    "type": "unknown",
+    "timestamp": "2025-12-04T18:01:15.332213",
+    "attempt": 3,
+    "http_status": 200,
+    "tld": "org",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "xfg.com",
+    "pattern": "acronym_style",
+    "type": "http-error-000",
+    "timestamp": "2025-12-04T18:01:19.019561",
+    "attempt": 5,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "cat28.com",
+    "pattern": "numeric_insertion",
+    "type": "active",
+    "timestamp": "2025-12-04T18:01:22.959933",
+    "attempt": 15,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "pife.com",
+    "pattern": "syllable_pattern",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T18:01:25.636446",
+    "attempt": 18,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "shopify.com",
+    "pattern": "brand_style",
+    "type": "active",
+    "timestamp": "2025-12-04T18:01:27.055266",
+    "attempt": 19,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "lionbook.online",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-04T18:04:27.998985",
+    "attempt": 2,
+    "http_status": 200,
+    "tld": "online",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "goeasy.xyz",
+    "pattern": "brand_style",
+    "type": "active",
+    "timestamp": "2025-12-04T18:04:28.638163",
+    "attempt": 3,
+    "http_status": 200,
+    "tld": "xyz",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "ved.org",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-04T18:04:31.950053",
+    "attempt": 12,
+    "http_status": 200,
+    "tld": "org",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "star.com",
+    "pattern": "prefix_suffix",
+    "type": "active",
+    "timestamp": "2025-12-04T18:04:37.602794",
+    "attempt": 22,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "techserver.com",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-04T18:04:41.357095",
+    "attempt": 28,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "tech365.com",
+    "pattern": "tech_term",
+    "type": "active",
+    "timestamp": "2025-12-04T18:11:24.831104",
+    "attempt": 5,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "gib.com",
+    "pattern": "reverse_domain",
+    "type": "unknown",
+    "timestamp": "2025-12-04T18:11:25.840259",
+    "attempt": 9,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "svb8.com",
+    "pattern": "acronym_style",
+    "type": "active",
+    "timestamp": "2025-12-04T18:11:29.293256",
+    "attempt": 10,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "doglife.io",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-04T18:11:30.151471",
+    "attempt": 11,
+    "http_status": 200,
+    "tld": "io",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "golta.net",
+    "pattern": "word_mashup",
+    "type": "http-error-443",
+    "timestamp": "2025-12-04T18:11:45.275717",
+    "attempt": 13,
+    "http_status": 200,
+    "tld": "net",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "colddrive.com",
+    "pattern": "reverse_domain",
+    "type": "http-error-000",
+    "timestamp": "2025-12-04T18:11:53.918157",
+    "attempt": 13,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "webvideo.com",
+    "pattern": "two_words",
+    "type": "http-error-100",
+    "timestamp": "2025-12-04T18:22:28.811006",
+    "attempt": 2,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "digital-radio.com",
+    "pattern": "two_words",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T18:22:31.158129",
+    "attempt": 3,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "webcore.com",
+    "pattern": "tech_term",
+    "type": "active",
+    "timestamp": "2025-12-04T18:22:38.148843",
+    "attempt": 10,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "isi.com",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-04T18:22:41.516813",
+    "attempt": 12,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "ipa.io",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-04T18:22:54.392193",
+    "attempt": 19,
+    "http_status": 200,
+    "tld": "io",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "bestdeal.com",
+    "pattern": "reverse_domain",
+    "type": "http-error-000",
+    "timestamp": "2025-12-04T18:23:04.905831",
+    "attempt": 19,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "prolink.io",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-04T18:26:01.574451",
+    "attempt": 2,
+    "http_status": 200,
+    "tld": "io",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "dealday.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-04T18:26:03.223197",
+    "attempt": 7,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "viread.xyz",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-04T18:26:05.014498",
+    "attempt": 14,
+    "http_status": 200,
+    "tld": "xyz",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "markal.net",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-04T18:26:08.238673",
+    "attempt": 17,
+    "http_status": 200,
+    "tld": "net",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "bestplay.io",
+    "pattern": "two_words",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T18:26:09.274639",
+    "attempt": 18,
+    "http_status": 200,
+    "tld": "io",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "sigold.com",
+    "pattern": "word_mashup",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T18:44:07.874164",
+    "attempt": 2,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "truech.com",
+    "pattern": "phonetic_hash",
+    "type": "active",
+    "timestamp": "2025-12-04T18:44:09.279461",
+    "attempt": 7,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "runfish.com",
+    "pattern": "word_mashup",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T18:44:10.392721",
+    "attempt": 10,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "water69.com",
+    "pattern": "word_number",
+    "type": "active",
+    "timestamp": "2025-12-04T18:44:12.653673",
+    "attempt": 14,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "oediv.com",
+    "pattern": "reverse_domain",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T18:44:14.069680",
+    "attempt": 15,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "seol.org",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-04T18:53:46.580113",
+    "attempt": 3,
+    "http_status": 200,
+    "tld": "org",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "spoax.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-04T18:53:47.275982",
+    "attempt": 4,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "harki.com",
+    "pattern": "consonant_cluster",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T18:53:49.360046",
+    "attempt": 6,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "fh.org",
+    "pattern": "acronym_style",
+    "type": "active",
+    "timestamp": "2025-12-04T18:53:53.619931",
+    "attempt": 7,
+    "http_status": 200,
+    "tld": "org",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "plusdeal.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-04T18:53:55.371058",
+    "attempt": 10,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "ibird.com",
+    "pattern": "prefix_suffix",
+    "type": "active",
+    "timestamp": "2025-12-04T19:00:15.325329",
+    "attempt": 7,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "sharebest.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-04T19:03:08.601126",
+    "attempt": 5,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "netport.net",
+    "pattern": "tech_term",
+    "type": "unknown",
+    "timestamp": "2025-12-04T19:03:10.306769",
+    "attempt": 9,
+    "http_status": 200,
+    "tld": "net",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "home43.app",
+    "pattern": "word_number",
+    "type": "active",
+    "timestamp": "2025-12-04T19:03:16.473797",
+    "attempt": 12,
+    "http_status": 200,
+    "tld": "app",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "ku8.com",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-04T19:03:20.732713",
+    "attempt": 14,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "fishgood.com",
+    "pattern": "two_words",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T19:03:22.632777",
+    "attempt": 15,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "fishhost.com",
+    "pattern": "reverse_domain",
+    "type": "active",
+    "timestamp": "2025-12-04T19:14:35.287226",
+    "attempt": 5,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "tiger2020.com",
+    "pattern": "word_number",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T19:14:37.332208",
+    "attempt": 7,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "pizzaspot.com",
+    "pattern": "brand_style",
+    "type": "unknown",
+    "timestamp": "2025-12-04T19:14:39.061176",
+    "attempt": 11,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "filezo.net",
+    "pattern": "brand_style",
+    "type": "active",
+    "timestamp": "2025-12-04T19:14:40.991157",
+    "attempt": 16,
+    "http_status": 200,
+    "tld": "net",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "jcb.com",
+    "pattern": "acronym_style",
+    "type": "active",
+    "timestamp": "2025-12-04T19:14:42.812852",
+    "attempt": 17,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "video.app",
+    "pattern": "prefix_suffix",
+    "type": "active",
+    "timestamp": "2025-12-04T19:16:54.512213",
+    "attempt": 6,
+    "http_status": 200,
+    "tld": "app",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "mountainnow.com",
+    "pattern": "two_words",
+    "type": "parked/for-sale",
+    "timestamp": "2025-12-04T19:20:11.406040",
+    "attempt": 2,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "sena6.com",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-04T19:20:13.431260",
+    "attempt": 6,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "starsale.com",
+    "pattern": "word_mashup",
+    "type": "active",
+    "timestamp": "2025-12-04T19:20:15.044540",
+    "attempt": 10,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "loxnet.com",
+    "pattern": "word_mashup",
+    "type": "unknown",
+    "timestamp": "2025-12-04T19:20:18.341384",
+    "attempt": 12,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "ecu3.com",
+    "pattern": "syllable_pattern",
+    "type": "active",
+    "timestamp": "2025-12-04T19:20:40.282874",
+    "attempt": 22,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "shopthe.net",
+    "pattern": "two_words",
+    "type": "http-error-000",
+    "timestamp": "2025-12-04T19:20:42.052188",
+    "attempt": 22,
+    "http_status": 200,
+    "tld": "net",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "radio2008.com",
+    "pattern": "word_number",
+    "type": "active",
+    "timestamp": "2025-12-04T19:31:10.812255",
+    "attempt": 3,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "techhub.com",
+    "pattern": "brand_style",
+    "type": "active",
+    "timestamp": "2025-12-04T19:31:22.272571",
+    "attempt": 8,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "hubtech.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-04T19:31:36.298223",
+    "attempt": 14,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "gamefood.com",
+    "pattern": "two_words",
+    "type": "active",
+    "timestamp": "2025-12-04T19:31:39.198954",
+    "attempt": 21,
+    "http_status": 200,
+    "tld": "com",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  },
+  {
+    "domain": "silverspot.xyz",
+    "pattern": "brand_style",
+    "type": "active",
+    "timestamp": "2025-12-04T19:31:40.792299",
+    "attempt": 27,
+    "http_status": 200,
+    "tld": "xyz",
+    "has_ssl": 0,
+    "content_length": 0,
+    "content_hash": ""
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "favorites": [],
+  "target_sites": 5,
+  "speed": "0.1",
+  "discoveries": [
+    {
+      "domain": "radio2008.com",
+      "pattern": "word_number",
+      "type": "active",
+      "timestamp": "2025-12-04T19:31:10.812255",
+      "attempt": 3,
+      "http_status": 200,
+      "tld": "com",
+      "has_ssl": 0,
+      "content_length": 0,
+      "content_hash": ""
+    },
+    {
+      "domain": "techhub.com",
+      "pattern": "brand_style",
+      "type": "active",
+      "timestamp": "2025-12-04T19:31:22.272571",
+      "attempt": 8,
+      "http_status": 200,
+      "tld": "com",
+      "has_ssl": 0,
+      "content_length": 0,
+      "content_hash": ""
+    },
+    {
+      "domain": "hubtech.com",
+      "pattern": "two_words",
+      "type": "active",
+      "timestamp": "2025-12-04T19:31:36.298223",
+      "attempt": 14,
+      "http_status": 200,
+      "tld": "com",
+      "has_ssl": 0,
+      "content_length": 0,
+      "content_hash": ""
+    },
+    {
+      "domain": "gamefood.com",
+      "pattern": "two_words",
+      "type": "active",
+      "timestamp": "2025-12-04T19:31:39.198954",
+      "attempt": 21,
+      "http_status": 200,
+      "tld": "com",
+      "has_ssl": 0,
+      "content_length": 0,
+      "content_hash": ""
+    },
+    {
+      "domain": "silverspot.xyz",
+      "pattern": "brand_style",
+      "type": "active",
+      "timestamp": "2025-12-04T19:31:40.792299",
+      "attempt": 27,
+      "http_status": 200,
+      "tld": "xyz",
+      "has_ssl": 0,
+      "content_length": 0,
+      "content_hash": ""
+    }
+  ]
+}
